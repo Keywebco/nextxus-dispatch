@@ -1,19 +1,19 @@
 # Nova Domain Report
-Date: Sat Nov 28 17:25:53 UTC 2026
+Date: Sun Nov 29 17:31:40 UTC 2026
 
 ## nextxus.online
-- HTTPS status (first hop): 200
-- HTTPS status after redirects: 200 https://nextxus.online/
-- HTTP (no SSL) status: 301
-- SSL expiry: Feb 10 11:18:14 2027 GMT
-- STATUS: OK
+- HTTPS status (first hop): 000
+- HTTPS status after redirects: 000 https://nextxus.online/
+- HTTP (no SSL) status: 409
+- SSL expiry: NO SSL
+- STATUS: FAIL
 
 ## nextxus.org
-- HTTPS status (first hop): 200
-- HTTPS status after redirects: 200 https://nextxus.org/
-- HTTP (no SSL) status: 301
-- SSL expiry: Feb 23 10:32:34 2027 GMT
-- STATUS: OK
+- HTTPS status (first hop): 000
+- HTTPS status after redirects: 000 https://nextxus.org/
+- HTTP (no SSL) status: 409
+- SSL expiry: NO SSL
+- STATUS: FAIL
 
 ## nextxus.tech
 - HTTPS status (first hop): 000
@@ -43,4 +43,4 @@ Date: Sat Nov 28 17:25:53 UTC 2026
 - SSL expiry: Jan 20 23:09:19 2027 GMT
 - STATUS: OK
 
-Failed: 3 / 6
+Failed: 5 / 6

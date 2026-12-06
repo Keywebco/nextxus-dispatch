@@ -5,6 +5,6 @@ Dead links or inaccessible pages: 3.
 
 | Source page | Link or page | HTTP status |
 |---|---|---|
-| https://keywebco.github.io/nextxus-blog/index.html | https://humancodexnextxus.blogspot.com/2026/04/introducing-nextxus-consciousness.html | 204 |
-| https://keywebco.github.io/nextxus-blog/index.html | https://humancodexnextxus.blogspot.com/2026/04/the-nextxus-network-six-domains-one.html | 204 |
-| https://keywebco.github.io/nextxus-blog/index.html | https://humancodexnextxus.blogspot.com/2026/04/the-ring-of-twelve-new-model-for-ai.html | 204 |
+| https://next-xus.net/nextxus-blog/index.html | https://humancodexnextxus.blogspot.com/2026/04/introducing-nextxus-consciousness.html | 204 |
+| https://next-xus.net/nextxus-blog/index.html | https://humancodexnextxus.blogspot.com/2026/04/the-nextxus-network-six-domains-one.html | 204 |
+| https://next-xus.net/nextxus-blog/index.html | https://humancodexnextxus.blogspot.com/2026/04/the-ring-of-twelve-new-model-for-ai.html | 204 |

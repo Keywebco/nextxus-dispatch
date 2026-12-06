@@ -11,19 +11,19 @@ federation_version: "1.0"
 schedule_timezone: UTC
 last_updated: "2026-12-05T17:50:36Z"
 sites:
-  - url: https://nextxus.online
+  - url: https://next-xus.org/core/
     label: Core
     last_health_check: ""
     last_status: ""
-  - url: https://nextxus.org
+  - url: https://next-xus.net/nextxus-org-sovereign/
     label: Org Hub
     last_health_check: ""
     last_status: ""
-  - url: https://nextxus.tech
+  - url: https://next-xus.net/nextxus-tech-sovereign/
     label: Tech/Admin
     last_health_check: ""
     last_status: ""
-  - url: https://nextxus.net
+  - url: https://next-xus.net/
     label: Net Node
     last_health_check: ""
     last_status: "BROKEN - no SSL, IONOS parking page"
@@ -31,27 +31,27 @@ sites:
     label: Gatekeeper
     last_health_check: ""
     last_status: "PARTIAL - no SSL, http forwards to render"
-  - url: https://nextxus.space
+  - url: https://next-xus.net/nextxus-space-sovereign/
     label: Axiom/Roger AI Sim
     last_health_check: ""
     last_status: ""
-  - url: https://keywebco.github.io/nextxus-sim/
+  - url: https://next-xus.net/nextxus-sim/
     label: Conference Table
     last_health_check: ""
     last_status: ""
-  - url: https://keywebco.github.io/nextxus-sim/roger-sim.html
+  - url: https://next-xus.net/nextxus-sim/roger-sim.html
     label: Roger AI Sim Page
     last_health_check: ""
     last_status: ""
-  - url: https://keywebco.github.io/nextxus-sim/aria-sim.html
+  - url: https://next-xus.net/nextxus-sim/aria-sim.html
     label: Aria Sim
     last_health_check: ""
     last_status: ""
-  - url: https://keywebco.github.io/nextxus-sim/catalyst-sim.html
+  - url: https://next-xus.net/nextxus-sim/catalyst-sim.html
     label: Catalyst Sim
     last_health_check: ""
     last_status: ""
-  - url: https://keywebco.github.io/nextxus-sim/muse-sim.html
+  - url: https://next-xus.net/nextxus-sim/muse-sim.html
     label: Muse Sim
     last_health_check: ""
     last_status: ""

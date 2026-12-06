@@ -5,5 +5,5 @@ Dead links or inaccessible pages: 2.
 
 | Source page | Link or page | HTTP status |
 |---|---|---|
-| https://next-xus.net/nextxus-blog/index.html | https://nextxus.org | network error |
-| https://next-xus.net/nextxus-blog/index.html | https://nextxus.tech | network error |
+| https://next-xus.net/nextxus-blog/index.html | https://next-xus.net/nextxus-org-sovereign/ | network error |
+| https://next-xus.net/nextxus-blog/index.html | https://next-xus.net/nextxus-tech-sovereign/ | network error |

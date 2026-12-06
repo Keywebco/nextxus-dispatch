@@ -5,4 +5,4 @@ Dead links or inaccessible pages: 1.
 
 | Source page | Link or page | HTTP status |
 |---|---|---|
-| https://keywebco.github.io/index.html | https://independent.academia.edu/RogerKeyserling/search?q=Roger%20Keyserling | 403 |
+| https://next-xus.net/index.html | https://independent.academia.edu/RogerKeyserling/search?q=Roger%20Keyserling | 403 |

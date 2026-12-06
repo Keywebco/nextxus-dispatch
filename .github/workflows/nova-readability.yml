@@ -18,13 +18,13 @@ jobs:
         shell: bash
         run: |
           pages=(
-            "https://nextxus.org"
-            "https://nextxus.tech"
-            "https://nextxus.space"
-            "https://keywebco.github.io/nextxus-sim/roger-sim.html"
-            "https://keywebco.github.io/nextxus-sim/aria-sim.html"
-            "https://keywebco.github.io/nextxus-sim/catalyst-sim.html"
-            "https://keywebco.github.io/nextxus-sim/muse-sim.html"
+            "https://next-xus.net/nextxus-org-sovereign/"
+            "https://next-xus.net/nextxus-tech-sovereign/"
+            "https://next-xus.net/nextxus-space-sovereign/"
+            "https://next-xus.net/nextxus-sim/roger-sim.html"
+            "https://next-xus.net/nextxus-sim/aria-sim.html"
+            "https://next-xus.net/nextxus-sim/catalyst-sim.html"
+            "https://next-xus.net/nextxus-sim/muse-sim.html"
           )
           # Counts only text a crawler sees WITHOUT running JavaScript:
           # <script>, <style>, <template> and <svg> contents are excluded.

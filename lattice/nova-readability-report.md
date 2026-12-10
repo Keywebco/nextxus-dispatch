@@ -1,19 +1,19 @@
 # Nova Readability Report
-Date: Thu Dec  3 12:27:05 UTC 2026
+Date: Thu Dec 10 00:44:40 UTC 2026
 
 ## https://next-xus.net/nextxus-org-sovereign/
-- HTTP status: 000
-- Crawlable word count (no JavaScript): 0
-- STATUS: FAIL - page did not load
+- HTTP status: 200
+- Crawlable word count (no JavaScript): 189
+- STATUS: OK
 
 ## https://next-xus.net/nextxus-tech-sovereign/
-- HTTP status: 000
-- Crawlable word count (no JavaScript): 0
-- STATUS: FAIL - page did not load
+- HTTP status: 200
+- Crawlable word count (no JavaScript): 212
+- STATUS: OK
 
 ## https://next-xus.net/nextxus-space-sovereign/
 - HTTP status: 200
-- Crawlable word count (no JavaScript): 442
+- Crawlable word count (no JavaScript): 270
 - STATUS: OK
 
 ## https://next-xus.net/nextxus-sim/roger-sim.html
@@ -36,4 +36,4 @@ Date: Thu Dec  3 12:27:05 UTC 2026
 - Crawlable word count (no JavaScript): 126
 - STATUS: OK
 
-Failed: 3 / 7
+Failed: 1 / 7
